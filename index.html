@@ -11,15 +11,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* TOKENS */
-:root{color-scheme:dark;--bg:#090d10;--surface:#111a1e;--surface2:#172329;--surface3:#223238;--text:#edf5f3;--muted:#9aaba9;--mint:#69e4d0;--peach:#f0a66a;--danger:#ef737b;--warning:#eab85c;--success:#61c99a;--line:rgba(176,205,198,.15);--line2:rgba(105,228,208,.36);--shadow:0 14px 42px rgba(0,0,0,.22);--r-card:12px;--r-btn:8px;--r-modal:16px;--body:Manrope,system-ui,sans-serif;--display:"Space Grotesk",Manrope,sans-serif;--max:1160px;--nav-h:68px}
-html[data-theme=light]{color-scheme:light;--bg:#f3f6f3;--surface:#fff;--surface2:#edf2ef;--surface3:#e1eae5;--text:#172522;--muted:#61716b;--mint:#087e70;--peach:#a85e2b;--line:rgba(26,61,51,.14);--line2:rgba(8,126,112,.3);--shadow:0 14px 42px rgba(24,47,39,.09)}
+:root{color-scheme:dark;--bg:#090d10;--surface:#111a1e;--surface2:#172329;--surface3:#223238;--text:#edf5f3;--muted:#9aaba9;--mint:#ff3b4f;--peach:#ff8a70;--danger:#ff5264;--warning:#eab85c;--success:#61c99a;--line:rgba(220,190,194,.15);--line2:rgba(255,59,79,.38);--shadow:0 14px 42px rgba(0,0,0,.22);--r-card:12px;--r-btn:8px;--r-modal:16px;--body:Manrope,system-ui,sans-serif;--display:"Space Grotesk",Manrope,sans-serif;--max:1160px;--nav-h:68px}
+html[data-theme=light]{color-scheme:light;--bg:#f3f6f3;--surface:#fff;--surface2:#edf2ef;--surface3:#e1eae5;--text:#172522;--muted:#61716b;--mint:#c81e35;--peach:#b94b3c;--line:rgba(65,28,34,.14);--line2:rgba(200,30,53,.3);--shadow:0 14px 42px rgba(24,47,39,.09)}
 /* BASE */
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:400 15px/1.65 var(--body);letter-spacing:-.01em}button,input,select,textarea{font:inherit}button{color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}img,svg{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display);line-height:1.16;letter-spacing:-.035em}[hidden]{display:none!important}:focus-visible{outline:2px solid var(--mint);outline-offset:3px}.container{width:100%;max-width:var(--max);margin:auto;padding:0 20px}.muted{color:var(--muted)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
 /* LAYOUT */
-#app{min-height:100vh;padding-bottom:calc(var(--nav-h) + 28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .3s}#app.show{opacity:1;visibility:visible}.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topbar-inner{max-width:var(--max);height:72px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:24px}.brand{display:flex;align-items:center;gap:11px;margin-right:auto}.brand-logo{width:42px;height:42px;border-radius:50%;overflow:hidden;background:var(--surface2);border:1px solid var(--line2);flex:none}.brand-logo img{width:100%;height:100%;object-fit:cover}.brand-name{font:700 17px var(--display);letter-spacing:.02em}.brand-tag{font-size:11px;color:var(--muted)}.nav-desktop{display:none;gap:5px}.page{display:none}.page.active{display:block;animation:page-in .28s cubic-bezier(.2,.8,.2,1)}.bottom-nav{position:fixed;z-index:40;left:0;right:0;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--line);padding:0 8px env(safe-area-inset-bottom)}.bn{position:relative;flex:1;height:var(--nav-h);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;background:none;color:var(--muted);font-size:11px;font-weight:700}.bn svg{width:22px;height:22px}.bn[aria-current=page]{color:var(--mint)}.bn[aria-current=page]:before{content:"";position:absolute;top:0;left:27%;right:27%;height:2px;border-radius:0 0 4px 4px;background:var(--mint);box-shadow:0 0 9px color-mix(in srgb,var(--mint) 40%,transparent)}
+#app{min-height:100vh;padding-bottom:calc(var(--nav-h) + 28px + env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .3s}#app.show{opacity:1;visibility:visible}.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.topbar-inner{max-width:var(--max);height:72px;margin:auto;padding:0 20px;display:flex;align-items:center;gap:24px}.brand{display:flex;align-items:center;gap:11px;margin-right:auto}.brand-logo{width:42px;height:42px;border-radius:50%;overflow:hidden;background:var(--surface2);border:1px solid var(--line2);flex:none}.brand-logo img{width:100%;height:100%;object-fit:cover}.brand-name{font:700 17px var(--display);letter-spacing:.02em}.brand-tag{font-size:11px;color:var(--muted)}.nav-desktop{display:none;gap:5px}.page{display:none}.page.active{display:block;animation:page-in .28s cubic-bezier(.2,.8,.2,1)}.bottom-nav{position:fixed;z-index:1000;left:0;right:0;bottom:0;display:flex;background:var(--bg);border-top:1px solid var(--line);padding:0 8px env(safe-area-inset-bottom);padding-bottom:max(8px,env(safe-area-inset-bottom));box-shadow:0 -8px 24px rgba(0,0,0,.12);isolation:isolate}.bn{position:relative;flex:1;height:var(--nav-h);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;background:none;color:var(--muted);font-size:11px;font-weight:700}.bn svg{width:22px;height:22px}.bn[aria-current=page]{color:var(--mint)}.bn[aria-current=page]:before{content:"";position:absolute;top:0;left:27%;right:27%;height:2px;border-radius:0 0 4px 4px;background:var(--mint);box-shadow:0 0 9px color-mix(in srgb,var(--mint) 40%,transparent)}
 /* COMPONENTS */
 .btn{min-height:44px;padding:0 17px;border:1px solid transparent;border-radius:var(--r-btn);display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:13px;font-weight:800;transition:transform .22s cubic-bezier(.2,.8,.2,1),background .22s,border-color .22s,box-shadow .22s}.btn svg{width:17px;height:17px}.btn-primary{background:var(--mint);color:#09201c}.btn-primary:hover{box-shadow:0 5px 18px color-mix(in srgb,var(--mint) 22%,transparent);transform:translateY(-1px)}.btn-ghost{background:transparent;border-color:var(--line);color:var(--text)}.btn-ghost:hover{border-color:var(--line2)}.btn-block{width:100%}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card)}.card-hover{transition:border-color .22s,transform .22s,box-shadow .22s}.card-hover:hover{border-color:var(--line2);transform:translateY(-2px);box-shadow:var(--shadow)}.badge{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;font-size:11px;font-weight:800;color:var(--mint)}.badge i{width:6px;height:6px;border-radius:50%;background:var(--success)}.section{margin-top:64px}.section-head{margin-bottom:20px}.section-head h2{font-size:30px}.section-head p{margin-top:6px;color:var(--muted);font-size:13px}.page-title{margin:44px 0 7px;font-size:38px}.page-sub{margin-bottom:24px;color:var(--muted);font-size:14px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.empty{padding:32px 18px;text-align:center;color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:var(--r-card)}.field{margin:0 0 15px}.label{display:block;margin-bottom:7px;font-size:12px;font-weight:800;color:var(--muted)}.input{width:100%;height:47px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);color:var(--text);font-size:14px;outline:none}.input:focus{border-color:var(--mint)}textarea.input{height:auto;min-height:90px;padding:12px;resize:vertical}.input.invalid{border-color:var(--danger)}.err{margin-top:5px;color:var(--danger);font-size:12px}.status{display:inline-flex;padding:4px 9px;border-radius:999px;font-size:10px;font-weight:800}.status.pending{color:var(--warning);background:color-mix(in srgb,var(--warning) 12%,transparent)}.status.success{color:var(--success);background:color-mix(in srgb,var(--success) 12%,transparent)}.status.failed{color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent)}
-.purchase-activity{display:grid;gap:10px}.purchase-activity-item{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);animation:activity-in .35s ease both}.purchase-activity-icon{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px;background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);font-size:17px}.purchase-activity-copy{min-width:0;flex:1}.purchase-activity-copy strong{display:block;font-size:12px;line-height:1.45}.purchase-activity-copy span{display:block;margin-top:3px;color:var(--muted);font-size:10px}.purchase-activity-empty{padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:12px;text-align:center}@keyframes activity-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+#liveSalesPopup{position:fixed;z-index:90;left:16px;bottom:calc(var(--nav-h) + 18px + env(safe-area-inset-bottom));width:min(360px,calc(100vw - 32px));padding:13px 15px;display:flex;align-items:center;gap:11px;background:var(--surface);border:1px solid var(--line2);border-radius:14px;box-shadow:0 16px 44px rgba(0,0,0,.28);opacity:0;transform:translateY(14px) scale(.98);pointer-events:none;transition:opacity .25s ease,transform .25s ease}#liveSalesPopup.show{opacity:1;transform:translateY(0) scale(1)}.live-sales-icon{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:11px;background:color-mix(in srgb,var(--success) 14%,transparent);color:var(--success);font-weight:900}.live-sales-copy{min-width:0;flex:1}.live-sales-copy strong{display:block;font-size:12px;line-height:1.45}.live-sales-copy span{display:block;margin-top:3px;color:var(--muted);font-size:10px}.live-sales-close{border:0;background:none;color:var(--muted);font-size:18px;padding:3px 5px;align-self:flex-start}.purchase-activity{display:grid;gap:10px}.purchase-activity-item{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);animation:activity-in .35s ease both}.purchase-activity-icon{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px;background:color-mix(in srgb,var(--success) 13%,transparent);color:var(--success);font-size:17px}.purchase-activity-copy{min-width:0;flex:1}.purchase-activity-copy strong{display:block;font-size:12px;line-height:1.45}.purchase-activity-copy span{display:block;margin-top:3px;color:var(--muted);font-size:10px}.purchase-activity-empty{padding:18px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);font-size:12px;text-align:center}@keyframes activity-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 /* HOME */
 .hero{position:relative;isolation:isolate;overflow:hidden;max-width:620px;margin:28px auto 0;padding:clamp(28px,6vw,58px);border:1px solid var(--line);border-radius:var(--r-card);background:linear-gradient(125deg,var(--surface),color-mix(in srgb,var(--surface) 88%,var(--mint)));}.hero:after{content:"";position:absolute;z-index:-1;width:190px;height:190px;right:-80px;top:-90px;border:1px solid var(--line2);border-radius:50%;box-shadow:0 0 0 24px color-mix(in srgb,var(--mint) 4%,transparent),0 0 0 48px color-mix(in srgb,var(--mint) 3%,transparent);opacity:.3}.hero h1{max-width:560px;margin:19px 0 13px;font-size:clamp(40px,8vw,62px)}.hero h1 em{font-style:normal;color:var(--mint)}.hero p{max-width:490px;color:var(--muted);font-size:14px}.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.features{display:grid;gap:12px;margin:18px auto 0;max-width:900px}.feature{display:flex;align-items:center;gap:13px;padding:16px}.feature-ico{width:40px;height:40px;display:grid;place-items:center;flex:none;border-radius:10px;background:var(--surface2);color:var(--mint)}.feature-ico svg{width:20px;height:20px}.feature strong{display:block;font-size:13px}.feature span{font-size:12px;color:var(--muted)}.steps{display:grid;gap:12px}.step{padding:19px}.step-no{font:700 12px var(--display);color:var(--peach)}.step strong{display:block;margin:8px 0 4px;font-size:14px}.step span{font-size:12px;color:var(--muted)}.footer{margin-top:60px;padding:24px 0 10px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:12px}.footer button{border:0;background:none;color:var(--mint);font-weight:800}
 /* PRODUCTS */
@@ -59,6 +59,174 @@ button:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 @media(min-width:900px){#app{padding-bottom:30px}.nav-desktop{display:flex}.nav-link{height:40px;padding:0 13px;border:1px solid transparent;border-radius:8px;background:none;color:var(--muted);font-size:12px;font-weight:800}.nav-link[aria-current=page]{color:var(--mint);border-color:var(--line2);box-shadow:0 0 12px color-mix(in srgb,var(--mint) 9%,transparent)}.bottom-nav{display:none}.product-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.buy-row .btn{min-height:37px}.hero{margin-top:38px}.page-title{margin-top:55px}}
 @media(max-width:380px){.container{padding:0 14px}.topbar-inner{padding:0 14px}.brand-tag{font-size:10px}.product-grid{gap:9px}.product-info{padding:10px}.product-name{font-size:13px}.current-price{font-size:13px}.hero{padding:25px 19px}.hero h1{font-size:39px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+.purchase-ticker{position:relative;top:auto;z-index:1;overflow:hidden;width:100%;background:var(--surface);border-bottom:1px solid var(--line);padding:10px 0;color:var(--text);font-size:12px;font-weight:700}.purchase-ticker[hidden]{display:none}.purchase-ticker-track{white-space:nowrap;display:flex;width:max-content;min-width:100%;animation:hanzyTicker 18s linear infinite}.purchase-ticker-track span{padding-left:100vw}.purchase-ticker-track span:after{content:"  •  Transaksi terverifikasi HANZY SHOP  •  ";color:var(--muted)}@keyframes hanzyTicker{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+ .product-detail-btn{display:inline-block;border:0;background:none;color:#3b82f6;border-radius:0;padding:2px 0;margin:2px 0 8px;font-size:12px;font-weight:700;text-decoration:none;cursor:pointer;line-height:1.35}
+.product-detail-btn:hover{text-decoration:underline;color:#60a5fa}
+.product-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.detail-more{overflow-wrap:anywhere;color:var(--text);line-height:1.75}.detail-paragraph{margin:0 0 12px;white-space:pre-wrap}.detail-section-title{font-weight:800;margin:14px 0 9px}.product-detail-content h3{margin:0 0 10px}.detail-facts{margin-top:14px;border-top:1px solid var(--line);padding-top:8px}.detail-order-form{padding:14px;border:1px solid var(--line);border-radius:14px;margin-top:12px}.detail-order-form h4{margin:0 0 8px}.detail-cta{display:block;width:100%;text-align:center;margin-top:14px}
+ 
+/* FINAL NAV FIX: viewport-anchored bottom navigation */
+html,body{min-height:100%;overflow-x:clip}
+#app{position:static!important;transform:none!important;filter:none!important;perspective:none!important;contain:none!important;padding-bottom:calc(var(--nav-h,68px) + 28px + env(safe-area-inset-bottom))!important}
+.bottom-nav{position:fixed!important;left:0!important;right:0!important;bottom:0!important;top:auto!important;z-index:99999!important;display:flex!important;transform:none!important;contain:layout paint!important;background:var(--bg)!important;padding:6px 8px max(8px,env(safe-area-inset-bottom))!important;box-shadow:0 -8px 24px rgba(0,0,0,.2)!important}
+@media(min-width:760px){.bottom-nav{display:none!important}#app{padding-bottom:30px!important}}
+@media(max-width:759px){.bottom-nav{display:flex!important}.nav-desktop{display:none!important}}
+/* Product detail link stays subtle and blue */
+.product-detail-content .detail-more{font-size:14px;line-height:1.75}
+.product-detail-content .detail-paragraph{margin:0 0 12px}
+
+/* Frontend stability patch: cards, details and scrollable modal */
+.product-grid{
+ display:grid!important;
+ grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))!important;
+ gap:16px!important;
+ align-items:stretch!important;
+}
+.product-card{
+ display:flex!important;
+ flex-direction:column!important;
+ height:100%!important;
+ min-width:0;
+ padding:16px!important;
+ border-radius:14px!important;
+}
+.product-card .product-media{margin:0 0 12px!important;border-radius:10px!important;flex:none}
+.product-card .product-info{display:flex;flex:1;flex-direction:column;padding:0!important;gap:8px!important}
+.product-card .product-name{font-size:14px;line-height:1.4}
+.product-card .product-desc{margin:0;color:var(--muted);font-size:12px;line-height:1.55}
+.product-card .product-desc.is-clamped{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.product-benefits{margin:0;padding-left:18px;display:grid;gap:5px;font-size:12px;line-height:1.5;color:var(--muted)}
+.product-detail-btn{align-self:flex-start;border:0;background:none;color:#3b82f6;padding:0;margin:0;font-size:12px;font-weight:700;cursor:pointer}
+.product-detail-btn:hover{text-decoration:underline}
+.product-card .product-prices{margin-top:2px}
+.product-card .stock{margin-top:0}
+.product-card .buy-row{margin-top:auto;padding-top:8px}
+.product-card .buy-row .btn{width:100%;min-height:42px}
+.overlay{align-items:flex-end}
+.modal{
+ display:flex!important;
+ flex-direction:column!important;
+ width:min(100%,520px)!important;
+ max-height:85vh!important;
+ overflow:hidden!important;
+ overscroll-behavior:contain;
+}
+.modal-head{flex:0 0 auto;position:relative;margin-bottom:12px}
+#modalBody{
+ flex:1 1 auto;
+ min-height:0;
+ overflow-y:auto;
+ overflow-x:hidden;
+ overscroll-behavior:contain;
+ -webkit-overflow-scrolling:touch;
+ padding-bottom:calc(18px + env(safe-area-inset-bottom));
+}
+.history-card{flex-shrink:0}
+.product-detail-content{display:flex;flex-direction:column;gap:14px}
+.product-detail-content h3{margin:0;font-size:18px}
+.detail-benefits,.detail-description{padding:13px;border:1px solid var(--line);border-radius:12px;line-height:1.65;overflow-wrap:anywhere}
+.detail-benefits h4,.detail-description h4{margin:0 0 8px;font-size:13px}
+.detail-benefits ul{margin:0;padding-left:19px;display:grid;gap:7px}
+.detail-description>div{font-size:13px;color:var(--muted)}
+.detail-facts{margin-top:0;padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:520px){
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .product-card{padding:12px!important}
+ .modal{max-height:85vh!important;border-radius:18px 18px 0 0!important}
+}
+
+/* HANZY FINAL PATCH — red accent, stable modal scrolling and consistent cards */
+:root{--mint:#ff3b4f;--line2:rgba(255,59,79,.38)}
+html[data-theme=light]{--mint:#c81e35;--line2:rgba(200,30,53,.3)}
+.bottom-nav{z-index:9000}
+.overlay{
+ position:fixed!important;inset:0!important;z-index:100000!important;
+ display:none;align-items:center!important;justify-content:center!important;
+ padding:16px!important;background:rgba(0,0,0,.72);
+ overflow:hidden;overscroll-behavior:contain;
+}
+.overlay.show{display:flex!important}
+.modal{
+ display:flex!important;flex-direction:column!important;
+ width:min(100%,520px)!important;max-height:88vh!important;max-height:88dvh!important;
+ overflow:hidden!important;border-radius:16px!important;
+ padding:18px 18px 0!important;border:1px solid var(--line);
+ background:var(--surface);overscroll-behavior:contain;
+}
+.modal-head{flex:0 0 auto!important;min-height:48px;margin:0 0 12px!important;padding:0 0 10px;border-bottom:1px solid var(--line)}
+.modal-head h3{min-width:0;line-height:1.25;overflow-wrap:anywhere}
+#modalBody{
+ flex:1 1 auto!important;min-height:0!important;
+ overflow-y:auto!important;overflow-x:hidden!important;
+ overscroll-behavior:contain!important;-webkit-overflow-scrolling:touch!important;
+ padding:0 2px calc(28px + env(safe-area-inset-bottom))!important;
+}
+#modalBody>*{min-width:0}
+body.modal-open{overflow:hidden}
+.order-detail-content{display:flex;flex-direction:column;gap:14px;min-width:0}
+.order-detail-actions{display:flex;flex-direction:column;gap:10px}
+.order-detail-actions .btn{position:static!important;width:100%;white-space:normal;min-height:46px;line-height:1.35}
+.order-summary-card{padding:15px;border:1px solid var(--line);border-radius:14px;background:var(--surface2)}
+.order-summary-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.order-date{font-size:11px;color:var(--muted)}
+.order-summary-card h3{font-size:18px;margin:12px 0 5px;overflow-wrap:anywhere}
+.order-total{display:block;color:var(--mint);font-size:18px;margin-top:4px}
+.order-kv-list{display:flex;flex-direction:column;gap:0;text-align:left}
+.kv{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.45}
+.kv:last-child{border-bottom:0}
+.kv>span{flex:0 0 38%;color:var(--muted)}
+.kv>b{flex:1;min-width:0;text-align:right;overflow-wrap:anywhere;word-break:break-word}
+.status-text{text-transform:capitalize}
+.delivery-panel,.review-form-panel{margin:0!important}
+.delivery-content{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:12px 0;padding:12px;border-radius:10px;background:var(--surface2)}
+.delivery-link{display:inline-block;color:var(--mint);font-weight:800;overflow-wrap:anywhere}
+.review-form-panel .field{width:100%;margin-top:12px}
+.review-form-panel .input,.review-form-panel select,.review-form-panel textarea{display:block;width:100%;max-width:100%;box-sizing:border-box}
+.review-form-panel textarea{min-height:110px;resize:vertical}
+.product-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))!important;gap:16px!important;align-items:stretch!important}
+.product-card{display:flex!important;flex-direction:column!important;height:100%!important;min-width:0;padding:16px!important;border-radius:14px!important}
+.product-card .product-media{position:relative!important;width:100%;aspect-ratio:1.15!important;overflow:hidden!important;margin:0 0 12px!important;border-radius:11px!important;flex:none}
+.product-card .product-media img{width:100%;height:100%;object-fit:cover}
+.product-card .product-info{display:flex;flex:1;flex-direction:column;align-items:stretch;gap:8px;padding:0!important;min-width:0}
+.product-card .product-name{font-size:14px;line-height:1.4}
+.product-card .product-prices{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;order:initial}
+.product-card .current-price{font-size:15px;color:var(--mint)}
+.product-card .stock{font-size:11px;color:var(--muted)}
+.product-card .product-desc{margin:0;font-size:12px;line-height:1.55;color:var(--muted)}
+.product-card .product-desc.is-clamped{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.product-benefits{display:grid;gap:5px;margin:0;padding-left:18px;font-size:12px;line-height:1.5;color:var(--muted)}
+.product-detail-btn{align-self:flex-start;display:inline-block;border:0;background:none;color:#4f91ff;padding:0;margin:0;font-size:12px;font-weight:800;cursor:pointer}
+.product-detail-btn:hover{text-decoration:underline}
+.product-card .buy-row{margin-top:auto;padding-top:8px}
+.product-card .buy-row .btn{width:100%;min-height:43px}
+.product-detail-content{display:flex;flex-direction:column;gap:14px}
+.detail-benefits,.detail-description{padding:13px;border:1px solid var(--line);border-radius:12px;line-height:1.65;overflow-wrap:anywhere}
+.detail-benefits h4,.detail-description h4{margin:0 0 8px;font-size:13px}
+.detail-benefits ul{margin:0;padding-left:19px;display:grid;gap:7px}
+.detail-description>div{font-size:13px;color:var(--muted)}
+@media(max-width:600px){
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .product-card{padding:12px!important}
+ .overlay{padding:12px!important}
+ .modal{max-height:88vh!important;max-height:88dvh!important;padding:16px 14px 0!important}
+ .order-summary-top{align-items:flex-start}
+}
+@media(max-width:360px){.product-grid{grid-template-columns:1fr!important}}
+
+/* HANZY SHOP storefront refinement — charcoal + signature red */
+:root{--bg:#090b0e;--surface:#11161b;--surface2:#171e24;--surface3:#202a32;--mint:#f04452;--peach:#ff7b83;--danger:#ff5264;--line:rgba(255,255,255,.085);--line2:rgba(240,68,82,.34);--shadow:0 16px 42px rgba(0,0,0,.28)}
+html[data-theme=light]{--bg:#f4f5f6;--surface:#fff;--surface2:#eef0f2;--surface3:#e3e6e9;--text:#171b20;--muted:#68717b;--mint:#d72e40;--peach:#b92f40;--line:rgba(20,25,30,.12);--line2:rgba(215,46,64,.3)}
+body{background:var(--bg)}
+.topbar{background:color-mix(in srgb,var(--bg) 95%,transparent);border-bottom-color:var(--line)}
+.brand-logo{border-radius:11px;border-color:var(--line2)}
+.btn-primary{background:#e83d4d;color:#fff}
+.btn-primary:hover{box-shadow:0 6px 18px rgba(232,61,77,.18)}
+.badge{color:#ff7b85;border-color:rgba(240,68,82,.22);background:rgba(240,68,82,.06)}
+.bottom-nav{background:color-mix(in srgb,var(--bg) 97%,transparent);border-top-color:var(--line)}
+.bn[aria-current=page]{color:#ff6572}.bn[aria-current=page]:before{background:#f04452;box-shadow:none}
+.card{border-color:var(--line);background:var(--surface)}
+input:focus,select:focus,textarea:focus{outline-color:#f04452}
+@media(min-width:900px){.nav-desktop{display:flex}.bottom-nav{display:none}#app{padding-bottom:35px}.topbar-inner{height:76px}}
 </style>
 <script>
 try{const saved=localStorage.getItem('hanzy-theme');document.documentElement.dataset.theme=saved==='light'||saved==='dark'?saved:(matchMedia('(prefers-color-scheme:light)').matches?'light':'dark')}catch(e){document.documentElement.dataset.theme='dark'}
@@ -78,11 +246,11 @@ body{letter-spacing:0}.topbar{background:color-mix(in srgb,var(--bg) 94%,transpa
 </svg>
 <div id="splash" aria-label="Memuat Hanzy"><div class="splash-inner"><div class="splash-logo"><img src="https://files.catbox.moe/cqwyz4.jpg" alt="Logo Hanzy"></div><div class="splash-title">Hanzy</div><div class="splash-sub">Bayar gampang, tanpa drama.</div><div class="splash-loader"><span class="loader-ring"></span><span class="loader-copy">Menyiapkan halaman...</span></div><div class="splash-bar"><i></i></div></div></div>
 <div id="app">
-<header class="topbar"><div class="topbar-inner"><div class="brand"><div class="brand-logo"><img src="https://files.catbox.moe/cqwyz4.jpg" alt="Logo Hanzy"></div><div><div class="brand-name">Hanzy</div><div class="brand-tag">Bayar gampang, tanpa drama.</div></div></div><nav class="nav-desktop" id="navDesktop" aria-label="Navigasi utama"></nav></div></header>
+<header class="topbar"><div class="topbar-inner"><div class="brand"><div class="brand-logo"><img src="https://files.catbox.moe/cqwyz4.jpg" alt="Logo Hanzy"></div><div><div class="brand-name">Hanzy</div><div class="brand-tag">Bayar gampang, tanpa drama.</div></div></div><nav class="nav-desktop" id="navDesktop" aria-label="Navigasi utama"></nav></div><div id="purchaseTicker" class="purchase-ticker" role="status" aria-live="polite" hidden><div class="purchase-ticker-track"><span id="purchaseTickerText"></span></div></div>
 <main class="page active" id="page-home"><div class="container">
-<section class="hero"><span class="badge"><i></i> Admin lagi online</span><h1>Bayar gampang,<br><em>tanpa drama.</em></h1><p>Pilih produk, lanjutkan pembayaran melalui payment gateway, dan pantau status transaksi langsung dari riwayat.</p><div class="hero-cta"><button class="btn btn-primary" data-action="nav" data-page="product">Lihat Produk</button><button class="btn btn-ghost" data-action="nav" data-page="history">Lihat Riwayat</button></div></section>
+<section class="hero"><span class="badge"><i></i> Admin lagi online</span><h1>Bayar gampang,<br><em>tanpa drama.</em></h1><p>Pilih produk, lanjutkan pembayaran melalui payment gateway, dan pantau status transaksi langsung dari riwayat.</p><div class="hero-cta"><button type="button" class="btn btn-primary" data-action="nav" data-page="product">Lihat Produk</button><button type="button" class="btn btn-ghost" data-action="nav" data-page="history">Lihat Riwayat</button></div></section>
 <div class="features"><div class="card feature"><div class="feature-ico" data-ic="shield"></div><div><strong>Transaksi jelas</strong><span>Detail pembayaran ditampilkan dulu.</span></div></div><div class="card feature"><div class="feature-ico" data-ic="bolt"></div><div><strong>Pembayaran praktis</strong><span>Alur pembayaran disiapkan dalam satu halaman.</span></div></div><div class="card feature"><div class="feature-ico" data-ic="chat"></div><div><strong>Status transparan</strong><span>Pantau transaksi dari menu riwayat.</span></div></div></div>
-<section class="section" id="purchaseActivitySection" aria-live="polite"><div class="section-head"><h2>Aktivitas Pembelian</h2><p>Pembaruan pesanan yang sudah berhasil dibayar.</p></div><div class="purchase-activity" id="purchaseActivityList"><div class="purchase-activity-empty">Belum ada aktivitas pembelian.</div></div></section>
+
 <section class="section" id="reviewsSection"><div class="section-head"><h2>Testimoni Pembeli</h2><p>Ulasan dari pelanggan Hanzy.</p></div><div class="review-grid" id="reviewList"><div class="review-empty">Belum ada testimoni.</div></div></section>
 
 <section class="section"><div class="section-head"><h2>Cara Belanja</h2><p>Ringkas, jelas, dan bisa dipantau.</p></div><div class="steps"><div class="card step"><span class="step-no">01</span><strong>Pilih produk</strong><span>Cari produk yang kamu butuhkan.</span></div><div class="card step"><span class="step-no">02</span><strong>Checkout</strong><span>Lanjutkan ke halaman pembayaran otomatis.</span></div><div class="card step"><span class="step-no">03</span><strong>Isi pesanan</strong><span>Isi data pesanan dengan benar.</span></div><div class="card step"><span class="step-no">04</span><strong>Selesaikan pembayaran</strong><span>Status transaksi tersimpan di riwayat.</span></div></div></section>
@@ -91,10 +259,11 @@ body{letter-spacing:0}.topbar{background:color-mix(in srgb,var(--bg) 94%,transpa
 <main class="page" id="page-product"><div class="container"><h1 class="page-title">Produk</h1><p class="page-sub">Pilih produk yang kamu mau.</p><div class="category-filter" id="categoryFilter"></div><div class="product-grid" id="productList"></div></div></main>
 <main class="page" id="page-history"><div class="container"><h1 class="page-title">Riwayat</h1><p class="page-sub">Pantau transaksi dan status pembayaranmu.</p><div class="history-tools" id="historyTools" hidden><button class="btn btn-ghost" data-action="clear-history">Bersihkan semua</button></div><div class="history-list" id="historyList"></div></div></main>
 <main class="page" id="page-settings"><div class="container"><h1 class="page-title">Pengaturan</h1><p class="page-sub">Atur tampilan aplikasi.</p><section class="card settings-group"><div class="group-title">Tampilan</div><button class="setting-row" data-action="toggle-theme" role="switch" aria-checked="false" id="themeRow"><div class="setting-copy"><strong>Mode gelap / terang</strong><small id="themeDescription">Mode gelap aktif</small></div><span class="theme-switch" aria-hidden="true"><span data-ic="moon"></span><span data-ic="sun"></span></span></button></section><section class="card settings-group"><div class="group-title">Bantuan</div><button class="setting-row" data-action="wa"><div class="setting-copy"><strong>Hubungi admin</strong><small>Chat lewat WhatsApp</small></div><span data-ic="chev"></span></button></section></div></main>
-<nav class="bottom-nav" id="bottomNav" aria-label="Navigasi bawah"></nav>
 </div>
+<nav class="bottom-nav" id="bottomNav" aria-label="Navigasi bawah"></nav>
 <div class="overlay" id="overlay" data-action="overlay"><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1"><header class="modal-head"><h3 id="modalTitle"></h3><button class="x" data-action="close-modal" aria-label="Tutup" data-ic="close"></button></header><div id="modalBody"></div></section></div>
 <div id="toast" role="status" aria-live="polite"></div>
+
 <script>
 'use strict';
 let WA_NUMBER='6283132642575';
@@ -140,14 +309,37 @@ let activeCategory='Semua';
 function renderProducts(){
  const box=$('productList'),cats=['Semua',...new Set(PRODUCTS.map(p=>String(p.category||'').trim()).filter(Boolean))];
  if(!cats.includes(activeCategory))activeCategory='Semua';
- $('categoryFilter').innerHTML=cats.length>1?cats.map(c=>`<button class="${c===activeCategory?'active':''}" data-action="category" data-category="${esc(c)}">${esc(c)}</button>`).join(''):'';
+ $('categoryFilter').innerHTML=cats.length>1?cats.map(c=>`<button type="button" class="${c===activeCategory?'active':''}" data-action="category" data-category="${esc(c)}">${esc(c)}</button>`).join(''):'';
  const rows=PRODUCTS.map((p,i)=>({...p,_index:i})).filter(p=>activeCategory==='Semua'||p.category===activeCategory);
  if(!rows.length){box.innerHTML='<div class="empty" style="grid-column:1/-1">Produk belum tersedia. Coba cek lagi nanti.</div>';return}
  box.innerHTML=rows.map(p=>{
-  const stock=p.stock==null?null:Number(p.stock),sold=stock!==null&&Number.isFinite(stock)&&stock<=0,low=stock!==null&&Number.isFinite(stock)&&stock>0&&stock<=5,old=money(p.original_price);
+  const stock=p.stock==null?null:Number(p.stock),sold=stock!==null&&Number.isFinite(stock)&&stock<=0;
+  const low=stock!==null&&Number.isFinite(stock)&&stock>0&&stock<=5;
+  const price=money(p.price),old=money(p.original_price);
+  const description=String(p.desc||'').trim();
+  const rawBenefits=Array.isArray(p.benefits)?p.benefits.map(x=>String(x??'').trim()).filter(Boolean):[];
+  const lines=description.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+  const extracted=lines.filter(x=>/^([-•*]|\d+[.)])\s+/.test(x)).map(x=>x.replace(/^([-•*]|\d+[.)])\s+/,'').trim()).filter(Boolean);
+  const benefits=rawBenefits.length?rawBenefits:extracted;
+  const plainDescription=extracted.length?lines.filter(x=>!/^([-•*]|\d+[.)])\s+/.test(x)).join(' ').trim():description;
+  const longDetails=benefits.length>3||description.length>100;
+  const shownBenefits=longDetails?benefits.slice(0,3):benefits;
+  const benefitsHtml=shownBenefits.length?`<ul class="product-benefits">${shownBenefits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+  const descHtml=plainDescription?`<p class="product-desc ${longDetails?'is-clamped':''}">${esc(plainDescription)}</p>`:'';
   const badge=p.badge?`<span class="product-badge ${String(p.badge).toLowerCase()==='promo'?'promo':String(p.badge).toLowerCase()==='baru'?'baru':''}">${esc(p.badge)}</span>`:'';
-  const photo=validImage(p.image_url)?`<img src="${esc(p.image_url.trim())}" alt="Foto ${esc(p.name)}" loading="lazy" onerror="this.remove();this.parentElement.classList.add('product-placeholder');this.parentElement.insertAdjacentHTML('afterbegin','<svg viewBox=\"0 0 24 24\" width=\"36\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\"><path d=\"M6 3h12l4 6-10 12L2 9z\"/></svg>')">`:`${ic(p.icon||'bag',36)}`;
-  return `<article class="card product ${sold?'sold-out':''}"><div class="product-media ${validImage(p.image_url)?'':'product-placeholder'}">${photo}${badge}${sold?'<span class="sold-label">Habis</span>':''}</div><div class="product-info"><strong class="product-name">${esc(p.name||'Produk')}</strong><p class="product-desc">${esc(p.desc||'')}</p><div class="product-prices">${old>money(p.price)?`<del class="old-price">${rp(old)}</del>`:''}<span class="current-price">${rp(p.price)}</span></div><div class="stock ${low?'low':''}">${sold?'Stok habis':low?`Sisa ${stock}`:Number.isFinite(stock)?`Stok ${stock}`:''}</div><div class="buy-row"><button class="btn btn-primary" data-action="buy" data-index="${p._index}" ${sold?'disabled':''}>${sold?'Habis':'Beli'}</button></div></div></article>`
+  const hasImage=validImage(p.image_url);
+  const photo=hasImage?`<img src="${esc(p.image_url.trim())}" alt="Foto ${esc(p.name)}" loading="lazy">`:`${ic(p.icon||'bag',36)}`;
+  return `<article class="card product product-card ${sold?'sold-out':''}">
+   <div class="product-media ${hasImage?'':'product-placeholder'}">${photo}${badge}${sold?'<span class="sold-label">Habis</span>':''}</div>
+   <div class="product-info">
+    <strong class="product-name">${esc(p.name||'Produk')}</strong>
+    <div class="product-prices">${old>price?`<del class="old-price">${rp(old)}</del>`:''}<span class="current-price">${rp(price)}</span></div>
+    <div class="stock ${low?'low':''}">${sold?'Stok habis':low?`Sisa ${stock}`:Number.isFinite(stock)?`Stok ${stock}`:'Stok tersedia'}</div>
+    ${descHtml}${benefitsHtml}
+    ${longDetails?`<button type="button" class="product-detail-btn" data-action="product-detail" data-index="${p._index}">Selengkapnya</button>`:''}
+    <div class="buy-row"><button type="button" class="btn btn-primary" data-action="buy" data-index="${p._index}" ${sold?'disabled':''}>${sold?'Habis':'Beli'}</button></div>
+   </div>
+  </article>`;
  }).join('');
 }
 window.setRemoteProducts=function(rows){
@@ -156,7 +348,7 @@ window.setRemoteProducts=function(rows){
   id:p.id,name:String(p.name||'Produk'),desc:String(p.description??p.desc??''),price:money(p.price),icon:p.icon||'bag',
   stock:p.stock==null?null:Number(p.stock),active:p.active!==false,
   image_url:typeof p.image_url==='string'?p.image_url:'',original_price:p.original_price==null?null:money(p.original_price),
-  category:typeof p.category==='string'?p.category:'',badge:typeof p.badge==='string'?p.badge:''
+  category:typeof p.category==='string'?p.category:'',badge:typeof p.badge==='string'?p.badge:'',benefits:Array.isArray(p.benefits)?p.benefits:[]
  }));
  renderProducts();
 };
@@ -190,24 +382,49 @@ function renderHistory(){
  if(!items.length){$('historyList').innerHTML=`<div class="empty"><p>Belum ada riwayat. Yuk order pertamamu.</p><button class="btn btn-primary" style="margin-top:15px" data-action="nav" data-page="product">Lihat Produk</button></div>`;return}
  $('historyList').innerHTML=items.map(item=>`<article class="card history-card" data-action="history-detail" data-id="${esc(item.id)}"><div class="history-main"><div class="history-top"><span class="status ${item.status==='success'?'success':item.status==='failed'?'failed':'pending'}">${statusLabel(item.status)}</span><span class="history-date">${esc(dateLabel(item.tanggal))}</span></div><div class="history-top" style="margin-top:6px"><strong class="history-name">${esc(item.produk)}</strong><strong class="history-price">${rp(item.harga)}</strong></div><div class="history-method">${esc(item.metode)} · ${esc(item.nama)}</div><div class="history-method" style="color:var(--mint);margin-top:4px">Hasil: ${esc(item.delivery_status==='completed'||item.delivery_status==='delivered'?'Sudah dikirim':item.delivery_status==='processing'?'Sedang diproses':'Menunggu')}</div></div><button class="trash" data-action="delete-history" data-id="${esc(item.id)}" aria-label="Hapus riwayat ${esc(item.produk)}">${ic('trash',16)}</button></article>`).join('');
 }
-let lastFocus=null,order={product:null,method:null,message:''};
-function openModal(title,content){lastFocus=document.activeElement;$('modalTitle').textContent=title;$('modalBody').innerHTML=content;hydrate($('modalBody'));$('overlay').classList.add('show');document.body.style.overflow='hidden';$('modal').scrollTop=0;$('modal').focus()}
-function closeModal(){if(!$('overlay').classList.contains('show'))return;$('overlay').classList.remove('show');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus()}
+let lastFocus=null,bodyOverflowBeforeModal='',order={product:null,method:null,message:''};
+function openModal(title,content){
+ if(!$('overlay').classList.contains('show')){lastFocus=document.activeElement;bodyOverflowBeforeModal=document.body.style.overflow||'';}
+ $('modalTitle').textContent=title;
+ $('modalBody').innerHTML=content;
+ hydrate($('modalBody'));
+ $('overlay').classList.add('show');
+ document.body.classList.add('modal-open');
+ document.body.style.overflow='hidden';
+ $('modalBody').scrollTop=0;
+ $('modal').scrollTop=0;
+ $('modal').focus();
+}
+function closeModal(){
+ if(!$('overlay').classList.contains('show'))return;
+ $('overlay').classList.remove('show');
+ document.body.classList.remove('modal-open');
+ document.body.style.overflow=bodyOverflowBeforeModal;
+ bodyOverflowBeforeModal='';
+ if(lastFocus&&lastFocus.focus)lastFocus.focus();
+}
 function orderPreview(p){return p?`<div class="order-preview"><div class="preview-img">${validImage(p.image_url)?`<img src="${esc(p.image_url)}" alt="Foto ${esc(p.name)}" loading="lazy">`:ic(p.icon||'bag',24)}</div><div><strong>${esc(p.name)}</strong><small>${rp(p.price)}</small></div></div>`:''}
 function stepbar(n){return `<div class="steps-mini">${[1,2,3,4].map(i=>`<span class="${i<=n?'on':''}"></span>`).join('')}</div>`}
-function openOrder(method=null,index=null){
+async function openOrder(method=null,index=null){
  order.product=index!==null?PRODUCTS[index]:null;
- const p=order.product;
- openModal('Checkout',`${stepbar(1)}${orderPreview(p)}<div class="pay-info gateway-preview"><div class="pay-label">PEMBAYARAN OTOMATIS</div><div class="gateway-mark">${ic('shield',30)}</div><strong>Payment Gateway</strong><p class="pay-hint">Setelah checkout, kamu akan diarahkan ke halaman pembayaran resmi. Metode pembayaran akan mengikuti opsi yang dikembalikan oleh server payment gateway.</p><span class="gateway-secure">${ic('shield',15)} Pembayaran aman · Status masuk ke riwayat</span></div><form id="orderForm" novalidate>${stepbar(2)}<div class="field"><label class="label" for="orderName">Nama</label><input class="input" id="orderName" autocomplete="name" placeholder="Nama kamu"></div><div class="field"><label class="label" for="orderPhone">No. WhatsApp</label><input class="input" id="orderPhone" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx"></div><div class="field"><label class="label" for="orderNote">Catatan / data produk (opsional)</label><textarea class="input" id="orderNote" placeholder="Masukkan ID akun atau detail yang diperlukan"></textarea></div><button class="btn btn-primary btn-block" type="submit">Lanjutkan ke Pembayaran</button>${stepbar(3)}</form>`);
+ const p=order.product;if(!p)return;
+ let formCfg=null;
+ try{const {data,error}=await window.supabaseClient.from('hanzy_product_order_forms').select('title,description,fields').eq('product_id',p.id).maybeSingle();if(!error&&data)formCfg=data}catch(e){console.warn('Form produk tidak terbaca',e)}
+ const fields=Array.isArray(formCfg?.fields)?formCfg.fields:[];
+ const extra=fields.map((f,i)=>{const type=['text','textarea','email','tel','url','number'].includes(String(f.type||'text').toLowerCase())?String(f.type||'text').toLowerCase():'text';const id='buyerExtra_'+i;const label=String(f.label||'Data tambahan');const ph=String(f.placeholder||'Isi '+label);return `<div class="field"><label class="label" for="${id}">${esc(label)}${f.required?' *':''}</label>${type==='textarea'?`<textarea class="input buyer-extra" id="${id}" data-extra-label="${esc(label)}" data-required="${f.required?'1':'0'}" placeholder="${esc(ph)}"></textarea>`:`<input class="input buyer-extra" id="${id}" type="${type}" data-extra-label="${esc(label)}" data-required="${f.required?'1':'0'}" placeholder="${esc(ph)}" ${f.required?'required':''}>`}</div>`}).join('');
+ const formIntro=formCfg?`<div class="detail-order-form"><h4>${esc(formCfg.title||'Format Pesanan')}</h4>${formCfg.description?`<p class="muted">${esc(formCfg.description)}</p>`:''}</div>`:'';
+ openModal('Checkout',`${stepbar(1)}${orderPreview(p)}<div class="pay-info gateway-preview"><div class="pay-label">PEMBAYARAN OTOMATIS</div><div class="gateway-mark">${ic('shield',30)}</div><strong>Payment Gateway</strong><p class="pay-hint">Setelah checkout, kamu akan diarahkan ke halaman pembayaran resmi.</p><span class="gateway-secure">${ic('shield',15)} Pembayaran aman · Status masuk ke riwayat</span></div><form id="orderForm" novalidate>${stepbar(2)}<div class="field"><label class="label" for="orderName">Nama</label><input class="input" id="orderName" autocomplete="name" placeholder="Nama kamu"></div><div class="field"><label class="label" for="orderPhone">No. WhatsApp</label><input class="input" id="orderPhone" type="tel" inputmode="tel" placeholder="08xxxxxxxxxx"></div>${formIntro}${extra}<div class="field"><label class="label" for="orderNote">Catatan tambahan (opsional)</label><textarea class="input" id="orderNote" placeholder="Catatan lain jika ada"></textarea></div><button class="btn btn-primary btn-block" type="submit">Lanjutkan ke Pembayaran</button>${stepbar(3)}</form>`);
 }
 function openWA(message='Halo Admin Hanzy, saya mau tanya tentang produk.'){window.open('https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(message),'_blank','noopener,noreferrer')}
 async function submitOrder(){
  const name=$('orderName'),phone=$('orderPhone'),note=$('orderNote');
+ const buyerFormData={};let extraBad=null;document.querySelectorAll('#orderForm .buyer-extra').forEach(el=>{const label=el.dataset.extraLabel||el.id;const value=el.value.trim();if(el.dataset.required==='1'&&!value&&!extraBad)extraBad=el;if(value)buyerFormData[label]=value;});
  document.querySelectorAll('.err').forEach(e=>e.remove());[name,phone].forEach(e=>e.classList.remove('invalid'));
  let bad=null;
  if(!order.product){toast('Pilih produk terlebih dahulu');return}
  if(!name.value.trim()){bad=name;showError(name,'Nama wajib diisi')}
  else if(!phone.value.trim()||!/^[+0-9 ()-]{8,18}$/.test(phone.value.trim())){bad=phone;showError(phone,'Nomor WhatsApp wajib diisi dengan benar')}
+ if(!bad&&extraBad){bad=extraBad;showError(extraBad,'Bagian ini wajib diisi')}
  if(bad){bad.focus();return}
  const submit=$('orderForm').querySelector('button[type="submit"]');
  submit.disabled=true;submit.textContent='Menghubungkan pembayaran...';
@@ -216,7 +433,7 @@ async function submitOrder(){
   if(!window.supabaseClient) throw new Error('Koneksi Supabase belum siap. Muat ulang halaman.');
   if(product.id===undefined||product.id===null) throw new Error('ID produk tidak ditemukan. Periksa data produk di Supabase.');
   const {data,error}=await window.supabaseClient.functions.invoke(window.HANZY_CREATE_PAYMENT_FUNCTION || 'create-payment',{
-   body:{product_id:String(product.id),buyer_name:name.value.trim(),buyer_phone:phone.value.trim(),buyer_email:null,note:note.value.trim()}
+   body:{product_id:String(product.id),buyer_name:name.value.trim(),buyer_phone:phone.value.trim(),buyer_email:null,note:note.value.trim(),buyer_form_data:buyerFormData}
   });
   if(error){
    let detail=error.message||'Function create-payment gagal dipanggil.';
@@ -268,26 +485,115 @@ async function trackHanzyOrder(orderId,accessToken){
 }
 
 function showError(el,msg){el.classList.add('invalid');const d=document.createElement('div');d.className='err';d.textContent=msg;el.parentNode.appendChild(d)}
-function historyDetail(id){const item=getHistory().find(x=>String(x.id)===String(id));if(!item)return;if(item.access_token&&!item.delivery_result_url&&!item.delivery_payload&&item.status!=='failed')trackHanzyOrder(item.order_id||item.id,item.access_token);const done=!!item.delivery_result_url||!!item.delivery_payload||item.delivery_status==='completed'||item.delivery_status==='delivered';openModal('Detail pesanan',`${stepbar(4)}<div class="history-card" style="padding:0 0 14px"><div class="history-main"><span class="status ${item.status==='success'?'success':item.status==='failed'?'failed':'pending'}">${statusLabel(item.status)}</span><h3 style="font-size:18px;margin:12px 0 6px">${esc(item.produk)}</h3><strong style="color:var(--mint)">${rp(item.harga)}</strong><p class="muted" style="font-size:12px;margin-top:7px">${esc(dateLabel(item.tanggal))}</p></div></div><div class="pay-info" style="text-align:left"><div class="kv"><span>Nama</span><b>${esc(item.nama)}</b></div><div class="kv"><span>Pembayaran</span><b>${esc(item.metode||GATEWAY_LABEL)}</b></div><div class="kv"><span>Pengiriman</span><b>${esc(item.delivery_mode==='auto'?'Otomatis':item.delivery_mode==='website'?'Website custom':'Antrean jasa')}</b></div><div class="kv"><span>Status hasil</span><b>${esc(item.delivery_status||'Menunggu pembayaran')}</b></div></div>${item.status==='success'&&(item.delivery_payload||item.delivery_result_url)?`<div class="pay-info"><b>Hasil pesanan kamu sudah tersedia</b>${item.delivery_payload?.content?`<pre style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:12px 0">${esc(item.delivery_payload.content)}</pre>`:''}${item.delivery_payload?.file_url?`<p><a href="${esc(item.delivery_payload.file_url)}" target="_blank" rel="noopener noreferrer">Lihat / unduh ${esc(item.delivery_payload.file_name||'file')}</a></p>`:''}${item.delivery_result_url?`<p><a href="${esc(item.delivery_result_url)}" target="_blank" rel="noopener noreferrer">Buka link hasil</a></p>`:''}<p class="pay-hint">Data ini hanya ditampilkan pada riwayat pesanan dengan akses token kamu.</p></div>`:`<p class="pay-hint">Hasil pesanan akan muncul di sini setelah pembayaran terverifikasi dan admin menyelesaikan pengiriman.</p>`}${done&&item.status==='success'?`<div class="pay-info" style="text-align:left"><b>Berikan testimoni</b><p class="pay-hint">Ulasan kamu akan tampil setelah disetujui admin.</p><div class="field"><label class="label">Rating</label><select class="input" id="buyerReviewRating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></div><div class="field"><label class="label">Komentar</label><textarea class="input" id="buyerReviewContent" maxlength="500" placeholder="Ceritakan pengalaman belanja kamu..."></textarea></div><button class="btn btn-primary btn-block" data-action="submit-review" data-id="${esc(item.id)}">Kirim testimoni</button></div>`:''}`)}
-async function submitBuyerReview(id){const item=getHistory().find(x=>String(x.id)===String(id));const content=$('buyerReviewContent')?.value.trim();const rating=Number($('buyerReviewRating')?.value||5);if(!item?.access_token||!content){toast('Isi testimoni terlebih dahulu.');return}const btn=$('modalBody').querySelector('[data-action="submit-review"]');if(btn){btn.disabled=true;btn.textContent='Mengirim...'}try{const {data,error}=await window.supabaseClient.functions.invoke('submit-review',{body:{order_id:item.order_id||item.id,access_token:item.access_token,customer_name:item.nama,content,rating}});if(error)throw error;if(!data?.success)throw new Error(data?.message||'Testimoni gagal dikirim.');toast('Testimoni terkirim dan menunggu persetujuan admin.');closeModal()}catch(e){toast('Gagal mengirim: '+(e.message||'Coba lagi.'));if(btn){btn.disabled=false;btn.textContent='Kirim testimoni'}}}
+function printHanzyReceipt(id){const item=getHistory().find(x=>String(x.id)===String(id));if(!item)return;const win=window.open('','_blank','width=520,height=720');if(!win){toast('Izinkan pop-up untuk mencetak struk.');return}const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[c]));win.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>Struk ${safe(item.order_id||item.id)}</title><style>body{font:14px Arial,sans-serif;padding:28px;color:#171717}h2{text-align:center;margin:0 0 5px}.muted{text-align:center;color:#666;font-size:12px}.line{border-top:1px dashed #aaa;margin:18px 0}.r{display:flex;justify-content:space-between;gap:16px;margin:10px 0}.total{font-size:18px;font-weight:bold}small{color:#666}</style></head><body><h2>HANZY SHOP</h2><p class="muted">STRUK PEMBELIAN</p><div class="line"></div><div class="r"><span>Order ID</span><b>${safe(item.order_id||item.id)}</b></div><div class="r"><span>Tanggal</span><b>${safe(dateLabel(item.tanggal))}</b></div><div class="r"><span>Nama</span><b>${safe(item.nama||'-')}</b></div><div class="r"><span>Produk</span><b>${safe(item.produk)}</b></div><div class="r"><span>Pembayaran</span><b>${safe(item.metode||GATEWAY_LABEL)}</b></div><div class="line"></div><div class="r total"><span>Total</span><b>${safe(rp(item.harga))}</b></div><div class="r"><span>Status</span><b>${safe(statusLabel(item.status))}</b></div><div class="line"></div><p class="muted">Terima kasih sudah berbelanja di HANZY SHOP.</p><script>window.onload=()=>window.print()<\/script></body></html>`);win.document.close()}
+function historyDetail(id){
+ const item=getHistory().find(x=>String(x.id)===String(id));if(!item)return;
+ if(item.access_token&&!item.delivery_result_url&&!item.delivery_payload&&item.status!=='failed')trackHanzyOrder(item.order_id||item.id,item.access_token);
+ const done=!!item.delivery_result_url||!!item.delivery_payload||item.delivery_status==='completed'||item.delivery_status==='delivered';
+ const prettyStatus=value=>String(value||'Menunggu pembayaran').replace(/[_-]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
+ const deliveryContent=item.delivery_payload?.content?`<pre class="delivery-content">${esc(item.delivery_payload.content)}</pre>`:'';
+ const deliveryFile=item.delivery_payload?.file_url?`<p><a class="delivery-link" href="${esc(item.delivery_payload.file_url)}" target="_blank" rel="noopener noreferrer">Lihat / unduh ${esc(item.delivery_payload.file_name||'file')}</a></p>`:'';
+ const deliveryUrl=item.delivery_result_url?`<p><a class="delivery-link" href="${esc(item.delivery_result_url)}" target="_blank" rel="noopener noreferrer">Buka link hasil</a></p>`:'';
+ const resultPanel=item.status==='success'&&(item.delivery_payload||item.delivery_result_url)
+  ?`<section class="pay-info delivery-panel" id="delivery-result"><b>Hasil pesanan kamu sudah tersedia</b>${deliveryContent}${deliveryFile}${deliveryUrl}<p class="pay-hint">Data ini hanya ditampilkan pada riwayat pesanan dengan akses token kamu.</p></section>`
+  :`<section class="pay-info delivery-panel" id="delivery-result"><b>Hasil pesanan belum tersedia</b><p class="pay-hint">Hasil akan muncul setelah pembayaran terverifikasi dan admin menyelesaikan pengiriman.</p></section>`;
+ const reviewPanel=done&&item.status==='success'?`<section class="pay-info review-form-panel"><b>Berikan testimoni</b><p class="pay-hint">Ulasan kamu akan tampil setelah disetujui admin.</p><div class="field"><label class="label" for="buyerReviewRating">Rating</label><select class="input" id="buyerReviewRating"><option value="5">★★★★★ (5)</option><option value="4">★★★★☆ (4)</option><option value="3">★★★☆☆ (3)</option><option value="2">★★☆☆☆ (2)</option><option value="1">★☆☆☆☆ (1)</option></select></div><div class="field"><label class="label" for="buyerReviewContent">Komentar</label><textarea class="input" id="buyerReviewContent" maxlength="500" placeholder="Ceritakan pengalaman belanja kamu..."></textarea></div><button type="button" class="btn btn-primary btn-block" data-action="submit-review" data-id="${esc(item.id)}">Kirim testimoni</button></section>`:'';
+ const deliveryMode=item.delivery_mode==='auto'?'Otomatis':item.delivery_mode==='website'?'Website custom':'Antrean jasa';
+ openModal('Detail pesanan',`
+  <div class="order-detail-content">
+   <div class="order-detail-actions">
+    <button type="button" class="btn btn-ghost btn-block" data-action="print-receipt" data-id="${esc(item.id)}">Cetak / Simpan Struk</button>
+    ${item.status==='success'?`<button type="button" class="btn btn-primary btn-block" data-action="show-delivery" data-id="${esc(item.id)}">KLIK DI SINI UNTUK AMBIL PRODUK ANDA</button>`:''}
+   </div>
+   ${stepbar(4)}
+   <section class="order-summary-card">
+    <div class="order-summary-top"><span class="status ${item.status==='success'?'success':item.status==='failed'?'failed':'pending'}">${esc(statusLabel(item.status))}</span><span class="order-date">${esc(dateLabel(item.tanggal))}</span></div>
+    <h3>${esc(item.produk||'Pesanan')}</h3>
+    <strong class="order-total">${rp(item.harga)}</strong>
+   </section>
+   <section class="pay-info order-kv-list">
+    <div class="kv"><span>Order ID</span><b>${esc(item.order_id||item.id)}</b></div>
+    <div class="kv"><span>Nama</span><b>${esc(item.nama||'-')}</b></div>
+    <div class="kv"><span>Pembayaran</span><b>${esc(item.metode||GATEWAY_LABEL)}</b></div>
+    <div class="kv"><span>Pengiriman</span><b>${esc(deliveryMode)}</b></div>
+    <div class="kv"><span>Status hasil</span><b class="status-text">${esc(prettyStatus(item.delivery_status))}</b></div>
+   </section>
+   ${resultPanel}
+   ${reviewPanel}
+  </div>`);
+}
+async function submitBuyerReview(id){const item=getHistory().find(x=>String(x.id)===String(id));const content=$('buyerReviewContent')?.value.trim();const rating=Number($('buyerReviewRating')?.value||5);if(!item?.access_token||!content){toast('Isi testimoni terlebih dahulu.');return}const btn=$('modalBody').querySelector('[data-action="submit-review"]');if(btn){btn.disabled=true;btn.dataset.permanentDisabled='1';btn.textContent='Mengirim...'}try{const {data,error}=await window.supabaseClient.functions.invoke('submit-review',{body:{order_id:item.order_id||item.id,access_token:item.access_token,customer_name:item.nama,content,rating}});if(error)throw error;if(!data?.success)throw new Error(data?.message||'Testimoni gagal dikirim.');toast('Testimoni terkirim dan menunggu persetujuan admin.');closeModal()}catch(e){toast('Gagal mengirim: '+(e.message||'Coba lagi.'));if(btn){btn.disabled=false;delete btn.dataset.permanentDisabled;btn.textContent='Kirim testimoni'}}}
 function deleteHistory(id){saveHistory(getHistory().filter(x=>String(x.id)!==String(id)));renderHistory();toast('Riwayat dihapus')}
 function clearHistory(){if(!getHistory().length)return;if(!confirm('Hapus semua riwayat pesanan?'))return;saveHistory([]);renderHistory();toast('Semua riwayat dibersihkan')}
+async function openProductDetail(index){
+ const p=PRODUCTS[Number(index)];if(!p)return;
+ const description=String(p.desc||'').trim();
+ const rawBenefits=Array.isArray(p.benefits)?p.benefits.map(x=>String(x??'').trim()).filter(Boolean):[];
+ const lines=description.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+ const extracted=lines.filter(x=>/^([-•*]|\d+[.)])\s+/.test(x)).map(x=>x.replace(/^([-•*]|\d+[.)])\s+/,'').trim()).filter(Boolean);
+ const benefits=rawBenefits.length?rawBenefits:extracted;
+ const descriptionOnly=extracted.length?lines.filter(x=>!/^([-•*]|\d+[.)])\s+/.test(x)).join('\n').trim():description;
+ let form='';
+ try{
+  const {data,error}=await window.supabaseClient.from('hanzy_product_order_forms').select('title,description,fields').eq('product_id',p.id).maybeSingle();
+  if(!error&&data){
+   const fields=Array.isArray(data.fields)?data.fields:[];
+   form=`<div class="detail-order-form"><h4>${esc(data.title||'Format Pesanan')}</h4>${data.description?`<p class="muted">${esc(data.description)}</p>`:''}${fields.map(f=>`<div class="kv"><span>${esc(f.label||'Data')}${f.required?' *':''}</span><b>${esc(f.placeholder||f.type||'Diisi saat checkout')}</b></div>`).join('')}</div>`;
+  }
+ }catch(e){console.warn('Format pesanan belum tersedia',e)}
+ const benefitHtml=benefits.length?`<section class="detail-benefits"><h4>Benefit / Keunggulan</h4><ul>${benefits.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`:'';
+ const descHtml=descriptionOnly?`<section class="detail-description"><h4>Detail produk</h4><div>${esc(descriptionOnly).replace(/\n/g,'<br>')}</div></section>`:'';
+ openModal('Detail produk',`<div class="product-detail-content"><h3>${esc(p.name)}</h3>${benefitHtml}${descHtml}<div class="detail-facts"><div class="kv"><span>Harga</span><b>${rp(p.price)}</b></div><div class="kv"><span>Stok</span><b>${p.stock==null?'Tersedia':Number(p.stock)<=0?'Habis':p.stock}</b></div></div>${form}<button type="button" class="btn btn-primary btn-block detail-cta" data-action="buy" data-index="${Number(index)}">Beli Sekarang</button></div>`);
+}
 function handleAction(el,e){
  const a=el.dataset.action;
  if(a==='nav')showPage(el.dataset.page);
+  else if(a==='product-detail')openProductDetail(el.dataset.index);
  else if(a==='wa')openWA();
  else if(a==='toggle-theme')setTheme(currentTheme()==='dark'?'light':'dark');
  else if(a==='buy')openOrder(null,Number(el.dataset.index));
  else if(a==='close-modal')closeModal();
  else if(a==='history-detail')historyDetail(el.dataset.id);
+  else if(a==='show-delivery'){e.preventDefault();const target=$('delivery-result');if(target)target.scrollIntoView({behavior:'smooth',block:'start'});else toast('Hasil produk belum tersedia.');}
+ else if(a==='print-receipt')printHanzyReceipt(el.dataset.id);
  else if(a==='submit-review'){e.stopPropagation();submitBuyerReview(el.dataset.id);}
  else if(a==='delete-history'){e.stopPropagation();deleteHistory(el.dataset.id)}
  else if(a==='clear-history')clearHistory();
  else if(a==='chat-history'){const item=getHistory().find(x=>String(x.id)===String(el.dataset.id));if(item)openWA(item.message||`Halo Admin, saya mau follow up pesanan ${item.produk}.`)}
  else if(a==='category'){activeCategory=el.dataset.category;renderProducts()}
 }
-document.addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el)return;if(el.dataset.action==='overlay'){if(e.target===el)closeModal();return}handleAction(el,e)});
-document.addEventListener('submit',e=>{if(e.target.id==='orderForm'){e.preventDefault();submitOrder()}});
+if(!window.__HANZY_DOCUMENT_CLICK_BOUND__){
+ window.__HANZY_DOCUMENT_CLICK_BOUND__=true;
+ document.addEventListener('click',e=>{
+  const el=e.target.closest('[data-action]');
+  if(!el)return;
+  e.stopPropagation();
+  if(el.dataset.action==='overlay'){if(e.target===el)closeModal();return}
+  if(el.dataset.clickLock==='1'||el.disabled||el.getAttribute('aria-disabled')==='true'){e.preventDefault();return}
+  if(el instanceof HTMLAnchorElement)e.preventDefault();
+  el.dataset.clickLock='1';
+  if(el instanceof HTMLButtonElement)el.disabled=true;
+  else el.setAttribute('aria-disabled','true');
+  window.setTimeout(()=>{
+   delete el.dataset.clickLock;
+   if(el instanceof HTMLButtonElement&&!el.dataset.permanentDisabled)el.disabled=false;
+   else if(!(el instanceof HTMLButtonElement))el.removeAttribute('aria-disabled');
+  },350);
+  handleAction(el,e);
+ });
+}
+let orderSubmitLocked=false;
+document.addEventListener('submit',e=>{
+ if(e.target.id!=='orderForm')return;
+ e.preventDefault();
+ if(orderSubmitLocked)return;
+ orderSubmitLocked=true;
+ const submit=e.target.querySelector('[type="submit"]');
+ if(submit)submit.disabled=true;
+ Promise.resolve(submitOrder()).finally(()=>{
+  window.setTimeout(()=>{orderSubmitLocked=false;if(submit&&submit.isConnected)submit.disabled=false},300);
+ });
+});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 buildNav();renderProducts();setTheme(currentTheme());hydrate();setTimeout(()=>{$('splash').classList.add('hide');$('app').classList.add('show')},1950);
 </script>
@@ -345,6 +651,15 @@ async function loadPurchaseActivity(){
   }catch(err){console.warn('Hanzy purchase activity:',err.message);box.innerHTML='<div class="purchase-activity-empty">Aktivitas pembelian belum tersedia.</div>';}
 }
 function escapeActivityText(value){return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function showLiveSalesPopup(item){const bar=document.getElementById('purchaseTicker');const text=document.getElementById('purchaseTickerText');if(!bar||!text||!item)return;text.textContent='✓ Seseorang baru saja membeli '+String(item.product_name||'produk')+'  •  Pembayaran berhasil';bar.hidden=false;const track=bar.querySelector('.purchase-ticker-track');track.style.animation='none';void track.offsetWidth;track.style.animation='';}
+function hideLiveSalesPopup(){const bar=document.getElementById('purchaseTicker');if(bar)bar.hidden=true;}
+function handleLivePurchaseInsert(payload){
+  const item=payload&&payload.new;
+  if(!item||!item.order_id)return;
+  showLiveSalesPopup(item);
+  loadPurchaseActivity();
+}
+
 window.supabaseClient = supabase;
 window.HANZY_CREATE_PAYMENT_FUNCTION = CREATE_PAYMENT_FUNCTION;
 async function loadCloudSettings(){
@@ -363,7 +678,9 @@ supabase.channel('public-site-changes')
   .on('postgres_changes',{event:'*',schema:'public',table:'products'},loadCloudProducts)
   .on('postgres_changes',{event:'*',schema:'public',table:'hanzy_payment_config'},loadCloudSettings)
   .on('postgres_changes',{event:'*',schema:'public',table:'hanzy_testimonials'},loadCloudReviews)
-  .on('postgres_changes',{event:'*',schema:'public',table:'hanzy_public_purchase_activity'},loadPurchaseActivity)
+  .on('postgres_changes',{event:'INSERT',schema:'public',table:'hanzy_public_purchase_activity'},handleLivePurchaseInsert)
+  .on('postgres_changes',{event:'UPDATE',schema:'public',table:'hanzy_public_purchase_activity'},loadPurchaseActivity)
+  .on('postgres_changes',{event:'DELETE',schema:'public',table:'hanzy_public_purchase_activity'},loadPurchaseActivity)
   .subscribe();
 </script>
 </body>
